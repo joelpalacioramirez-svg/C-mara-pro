@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">ÓpticaPro</string>
+    <string name="permission_title">Permisos de cámara</string>
+    <string name="permission_subtitle">ÓpticaPro necesita acceso a la cámara para capturar fotos en RAW, modo nocturno, retrato, panorámicas, QR y vídeo con micrófono opcional.</string>
+    <string name="permission_grant">Conceder permisos</string>
+    <string name="cd_shutter_photo">Tomar foto</string>
+    <string name="cd_shutter_video_start">Iniciar grabación de vídeo</string>
+    <string name="cd_shutter_video_stop">Detener grabación de vídeo</string>
+    <string name="cd_switch_camera">Cambiar cámara</string>
+    <string name="cd_open_gallery">Abrir galería reciente</string>
+    <string name="cd_open_settings">Abrir configuración</string>
+    <string name="cd_flash">Cambiar flash</string>
+    <string name="cd_timer">Cambiar temporizador</string>
+    <string name="cd_hdr">Alternar HDR+</string>
+    <string name="cd_raw_mode">Cambiar formato RAW/JPG</string>
+    <string name="cd_resolution">Seleccionar tamaño de foto</string>
+    <string name="cd_lock_af_ae">Bloquear enfoque y exposición</string>
+    <string name="cd_back">Volver</string>
+    <string name="cd_share">Compartir</string>
+    <string name="cd_close">Cerrar</string>
+    <string name="translator_firebase_notice">La traducción visual en vivo con IA requiere Firebase AI Logic. Por ahora se muestra una respuesta de demostración.</string>
+    <string name="storage_internal">Memoria interna</string>
+    <string name="storage_sd">Tarjeta SD</string>
+</resources>

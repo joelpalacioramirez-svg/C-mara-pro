@@ -1,0 +1,6 @@
+{
+  "name": "ÓpticaPro",
+  "description": "Cámara profesional con control manual, RAW/DNG, HDR+, modo nocturno, retrato, panorámica, escáner QR y traductor visual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
